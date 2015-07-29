@@ -14,11 +14,11 @@
 * **Simple UI**
   * ~~Zoom in and out~~
     * Zoom in always goes towards nearest object
-    * Clamp zoom
+    * ~~Clamp zoom~~
   * ~~Pan~~
-    * Pan with middle mouse
-    * Pan with arrow keys
-    * Panning does not change position.z
+    * ~~Pan with middle mouse~~
+    * ~~Pan with arrow keys~~
+    * ~~Panning does not change position.z~~
   * Camera follows a curve when zooming in and out
   * Context sensitive zoom and pan speeds
   * Hover over objects to see basic info
