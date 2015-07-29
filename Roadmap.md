@@ -12,9 +12,12 @@
   * Better skybox with twinkling stars
   * Star clouds in the background
 * **Simple UI**
-  * Zoom in and out
+  * ~~Zoom in and out~~
     * Zoom in always goes towards nearest object
-  * Pan
+  * ~~Pan~~
+    * Pan with middle mouse
+    * Pan with arrow keys
+  * Context sensitive zoom and pan speeds
   * Hover over objects to see basic info
   * Click object to zoom in and see detailed info
   * Solar system minimap
