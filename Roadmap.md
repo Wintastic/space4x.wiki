@@ -17,6 +17,8 @@
   * ~~Pan~~
     * Pan with middle mouse
     * Pan with arrow keys
+    * Panning does not change position.z
+  * Camera follows a curve when zooming in and out
   * Context sensitive zoom and pan speeds
   * Hover over objects to see basic info
   * Click object to zoom in and see detailed info
