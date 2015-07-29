@@ -14,6 +14,7 @@
 * **Simple UI**
   * ~~Zoom in and out~~
     * Zoom in always goes towards nearest object
+    * Clamp zoom
   * ~~Pan~~
     * Pan with middle mouse
     * Pan with arrow keys
