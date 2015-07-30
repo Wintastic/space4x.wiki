@@ -11,6 +11,7 @@
   * Draw orbit of planets and moons
   * Better skybox with twinkling stars
   * Star clouds in the background
+  * Celestial bodies spin with an angle
 * **Simple UI**
   * ~~Zoom in and out~~
     * Zoom in always goes towards nearest object
