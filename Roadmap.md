@@ -1,6 +1,6 @@
 ### First landmark
 * **Simple solar system (sun, few planets)**
-  * Moons around larger planets
+  * ~~Moons around larger planets~~
   * Asteroid belt
   * Generate different types of planets (only cosmetic)
     * Solid/Gas giants/Oceans/Cratered
