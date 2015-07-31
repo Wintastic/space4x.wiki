@@ -8,7 +8,8 @@
       * Liquids/cities/gasses
     * Planets with rings (Saturn)
   * Clouds/Atmosphere on planets
-  * Draw orbit of planets and moons
+  * ~~Draw orbit of planets and moons~~
+    * Gap between body and orbit
   * Better skybox with twinkling stars
   * Star clouds in the background
   * Celestial bodies spin with an angle
@@ -22,7 +23,9 @@
     * ~~Panning does not change position.z~~
   * Camera follows a curve when zooming in and out
   * Context sensitive zoom and pan speeds
-  * Hover over objects to see basic info
+  * ~~Hover over objects to see basic info~~
+    * Adjust position of basic info
+    * Add animation
   * Click object to zoom in and see detailed info
   * Solar system minimap
   * Design look and feel of UI
