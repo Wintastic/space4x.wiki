@@ -15,7 +15,6 @@
   * Celestial bodies spin with an angle
 * **Simple UI**
   * ~~Zoom in and out~~
-    * Zoom in always goes towards nearest object
     * ~~Clamp zoom~~
   * ~~Pan~~
     * ~~Pan with middle mouse~~
@@ -24,7 +23,7 @@
   * Camera follows a curve when zooming in and out
   * Context sensitive zoom and pan speeds
   * ~~Hover over objects to see basic info~~
-    * Adjust position of basic info
+    * ~~Adjust position of basic info~~
     * Add animation
   * Click object to zoom in and see detailed info
   * Solar system minimap
